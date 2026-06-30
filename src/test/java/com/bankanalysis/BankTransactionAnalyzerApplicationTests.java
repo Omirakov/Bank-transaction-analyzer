@@ -1,4 +1,4 @@
-package com.bankanalysis.Bank.transaction.analyzer;
+package com.bankanalysis;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

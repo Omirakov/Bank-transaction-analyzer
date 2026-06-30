@@ -1,4 +1,4 @@
-package com.bankanalysis.Bank.transaction.analyzer;
+package com.bankanalysis;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
